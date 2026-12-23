@@ -11,8 +11,8 @@ Starter PWA for personal British-English study, designed mobile-first for iPhone
 ## Publish on GitHub Pages
 1. Create a repository named `FLUENT`.
 2. Upload the contents of this folder to the repository root.
-3. In `vite.config.ts`, keep `base: '/FLUENT/'` if the repository URL is `https://USERNAME.github.io/FLUENT/`. For a user-site repository named `USERNAME.github.io`, change it to `base: '/'`.
-4. Add a GitHub Actions workflow to build and deploy the `dist` folder (or use a Pages action).
+3. In `vite.config.ts`, keep `base: '/Fluent/'` because your repository URL is `https://gaby-85.github.io/Fluent/`. For a user-site repository named `USERNAME.github.io`, change it to `base: '/'`.
+4. The included `.github/workflows/deploy.yml` builds and deploys the `dist` folder automatically when you push to `main`. In GitHub, open Settings → Pages and select **GitHub Actions** as the build and deployment source.
 5. Open the published URL in Safari on iPhone, tap Share → Add to Home Screen.
 
 ## Important voice limitation
