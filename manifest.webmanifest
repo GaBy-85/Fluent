@@ -1,0 +1,17 @@
+{
+  "name": "FLUENT — English Academy",
+  "short_name": "FLUENT",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "description": "Your personal English academy",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
